@@ -1,6 +1,6 @@
 ### Progress
 
-I'm posting the progress of my 100 day challenge.
+Here is my progress for a 100 day UI challenge.
 
 
 - [Day 1 - Login](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-001) 
