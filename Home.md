@@ -1,1 +1,11 @@
-Welcome to the Daily-UI-100-Day-Challenge wiki!
+### Progress
+
+Here is my progress for a 100 day UI challenge.
+
+
+- [Day 1 - Login](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-001) 
+- [Day 2 - Credit Card Details](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-002)
+- [Day 3 - Landing Page](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-003)
+- [Day 4 - Calculator](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-004)
+- [Day 5 - App Icon](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-005)
+- [Day 6 - User Profile](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-006)
