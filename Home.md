@@ -11,3 +11,6 @@ Here is my progress for a 100 day UI challenge.
 - [Day 6 - User Profile](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-006)
 - [Day 7 - Settings](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-007)
 - [Day 8 - A 404 Page](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-008)
+- [Day 9 - Music player](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-009)
+- [Day 10 - Share buttons](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-010)
+- [Day 11 - Flash alert](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-011)
