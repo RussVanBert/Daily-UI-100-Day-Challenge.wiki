@@ -14,3 +14,5 @@ Here is my progress for a 100 day UI challenge.
 - [Day 9 - Music Player](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-009)
 - [Day 10 - Share Buttons](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-010)
 - [Day 11 - Flash Alert](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-011)
+- [Day 12 - Single Item E-Commerce Page](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-012)
+- [Day 13 - Messaging App](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-013)
