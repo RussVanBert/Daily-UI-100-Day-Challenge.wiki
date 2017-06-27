@@ -16,3 +16,5 @@ Here is my progress for a 100 day UI challenge.
 - [Day 11 - Flash Alert](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-011)
 - [Day 12 - Single Item E-Commerce Page](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-012)
 - [Day 13 - Messaging App](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-013)
+- [Day 14 - Countdown Timer](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-014)
+- [Day 15 - On/Off Switch](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-015)
