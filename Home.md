@@ -18,3 +18,4 @@ Here is my progress for a 100 day UI challenge.
 - [Day 13 - Messaging App](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-013)
 - [Day 14 - Countdown Timer](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-014)
 - [Day 15 - On/Off Switch](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-015)
+- [Day 16 - Popup / Overlay](https://github.com/RussVanBert/Daily-UI-100-Day-Challenge/wiki/Day-016)
